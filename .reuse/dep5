@@ -17,3 +17,6 @@ Files: .github/workflows/** assets/*.png assets/*.svg prepare_build.sh switch.sh
 Copyright: 2023 DigitalCUBE <info@digitalcube.rs>
 License: GPL-3.0-or-later
 
+Files: .expo-shared/assets.json app.json.sample config/*.json google-services.json.sample package.json package-lock.json tools/sponsors.json
+Copyright: 2023 DigitalCUBE <info@digitalcube.rs>
+License: CC0-1.0
